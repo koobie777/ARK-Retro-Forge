@@ -1,5 +1,8 @@
 # ARK-Retro-Forge
 
+History: [CHANGELOG.md](CHANGELOG.md).
+
+
 > **Mission Tagline:** Ark Station distributes a portable .NET 8 toolkit for charting, validating, and organizing ROM cargo across Sony/Nintendo/SEGA sectors. Every sortie launches in **DRY-RUN** and ships as a single-file EXE; no installers, no registry debris.
 
 ---
