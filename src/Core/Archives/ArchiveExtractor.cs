@@ -23,7 +23,7 @@ public static class ArchiveExtractor
             Directory.CreateDirectory(destinationDirectory);
             var entries = 0;
 
-            using var archive = ArchiveFactory.Open(archivePath);
+            using var archive = ArchiveFactory.OpenArchive(archivePath);
             foreach (var entry in archive.Entries.Where(e => !e.IsDirectory))
             {
                 cancellationToken.ThrowIfCancellationRequested();
@@ -90,7 +90,7 @@ public static class ArchiveExtractor
 
     public static bool RequiresSubdirectory(string archivePath)
     {
-        using var archive = ArchiveFactory.Open(archivePath);
+        using var archive = ArchiveFactory.OpenArchive(archivePath);
         foreach (var entry in archive.Entries)
         {
             if (entry.IsDirectory)

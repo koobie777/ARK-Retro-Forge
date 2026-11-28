@@ -34,14 +34,10 @@ public sealed class DatDescriptionIndex
 
             using var stream = File.OpenRead(path);
             using var reader = new StreamReader(stream);
-            while (!reader.EndOfStream)
+            string? line;
+            while ((line = await reader.ReadLineAsync(cancellationToken)) != null)
             {
                 cancellationToken.ThrowIfCancellationRequested();
-                var line = await reader.ReadLineAsync();
-                if (line == null)
-                {
-                    continue;
-                }
 
                 line = line.Trim();
                 if (!line.StartsWith("description", StringComparison.OrdinalIgnoreCase))

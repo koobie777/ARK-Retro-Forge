@@ -4,6 +4,7 @@ ARK Retro Forge. History is this file.
 
 Subjects below are the commit messages on the default branch. They are not a claim about unreleased work.
 
+- 2026-11-27 fix(deps): bump SharpCompress to 0.48.1 (GHSA-6c8g-7p36-r338) and fix CI build
 - 2025-11-19 fix(cli): dynamic version retrieval in main menu
 - 2025-11-19 docs: add coding standards and troubleshooting to AGENTS.md
 - 2025-11-19 docs: rewrite AGENTS.md with updated architecture and protocols
